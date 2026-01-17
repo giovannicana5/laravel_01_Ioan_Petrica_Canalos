@@ -1,0 +1,14 @@
+.title {
+    color: black;
+    font-weight: 700;
+}
+.header-custom {
+    background-image: url('./media/Cinema.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.list-custom {
+    background-color: gray;
+    color: rgb(247, 247, 247);
+    padding: 20px;
+}
